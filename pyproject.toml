@@ -1,0 +1,45 @@
+[project]
+name = "remarkable-multidownload"
+version = "1.0.3"
+description = "Download multiple files from your remarkable tablet at once."
+readme = { file = "README.md", content-type = "text/markdown" }
+requires-python = ">=3.10"
+authors = [
+    { name = "Jannik", email = "32801117+spontanurlaub@users.noreply.github.com" },
+]
+maintainers = [
+    { name = "Jannik", email = "32801117+spontanurlaub@users.noreply.github.com" }
+]
+dependencies = [
+    "pydantic",
+    "requests",
+    "tqdm"
+]
+
+[project.urls]
+Homepage = "https://github.com/spontanurlaub/remarkable_multidownload"
+Documentation = "https://github.com/spontanurlaub/remarkable_multidownload#readme"
+Repository = "https://github.com/spontanurlaub/remarkable_multidownload"
+Issues = "https://github.com/spontanurlaub/remarkable_multidownload/issues"
+
+[dependency-groups]
+dev = [
+    "ruff",
+    "pytest",
+    "pytest-cov",
+    "ty",
+    "twine",
+    "build",
+    "pre-commit",
+    "rich",
+]
+
+[build-system]
+requires = ["uv_build"]
+build-backend = "uv_build"
+
+[project.scripts]
+remarkable_multidownload = "remarkable_multidownload.main:main"
+
+[tool.ruff]
+target-version = "py313"
